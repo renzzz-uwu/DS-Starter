@@ -1,0 +1,82 @@
+/* ServiceTab — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+.ds-servicetab {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  width: calc(var(--spacing) * 15);
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-on-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Figma 418:3148 — the white rounded-square base. */
+.ds-servicetab__base {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--spacing) * 15.5);
+  height: calc(var(--spacing) * 15.5);
+  padding: calc(var(--spacing) * 1.5);
+  border-radius: var(--radius-lg);
+  background: var(--color-bg);
+}
+
+.ds-servicetab:hover:not(:disabled) .ds-servicetab__base { background: var(--color-service-hover); }
+
+/* Figma 418:3148 / 418:3149 — the 48 box that carries the picture; in Selected it gains the ring. */
+.ds-servicetab__slot {
+  position: relative;
+  overflow: hidden;
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+}
+
+.ds-servicetab--selected .ds-servicetab__slot {
+  border: calc(var(--border-width-thin) * 1.5) solid var(--color-service-selected-border);
+  border-radius: calc(var(--radius-sm) * 1.5);
+}
+
+/* The source tint is rgba(241,164,164,0.2); the import stores the RGB without alpha, so the
+   overlay carries the source alpha and sits behind the picture, as in the Figma node. */
+.ds-servicetab__tint {
+  position: absolute;
+  inset: 0;
+  border-radius: calc(var(--radius-sm) * 1.5);
+  background: var(--color-service-selected-tint);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ds-servicetab--selected .ds-servicetab__tint { opacity: 0.2; }
+
+/* The exports are complete 48x48 illustrations, so the picture fills the slot exactly.
+   The Figma sprite crop recorded in revision 1 applied to the sprite sheet, not to these files. */
+.ds-servicetab__picture {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ds-servicetab__label {
+  font-size: var(--text-body-1);
+  line-height: var(--leading-normal);
+  font-weight: var(--font-weight-regular);
+  text-align: center;
+  color: var(--color-on-primary);
+}
+
+.ds-servicetab--selected .ds-servicetab__label { font-weight: var(--font-weight-medium); }
+
+/* No focus specimen exists in the set; the kit's ring pattern is reused. */
+.ds-servicetab:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-border-strong);
+  outline-offset: var(--border-width-thick);
+}
+
+.ds-servicetab:disabled { cursor: not-allowed; }

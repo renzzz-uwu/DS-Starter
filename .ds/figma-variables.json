@@ -1,0 +1,375 @@
+{
+  "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
+  "schema_version": "1.0",
+  "file_key": "mQSZH8vai3MnhGd7zlv1QW",
+  "imported_at": "2026-12-08T16:18:06.441Z",
+  "nodes": [
+    "393:9507",
+    "3326:597",
+    "3330:602",
+    "418:3150"
+  ],
+  "collections": [
+    {
+      "name": "Figma Colors",
+      "modes": [
+        {
+          "id": "f1",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": [
+        {
+          "id": "figma-shade-01",
+          "name": "shade-01",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "Shade 01"
+        },
+        {
+          "id": "figma-shade-02",
+          "name": "shade-02",
+          "type": "COLOR",
+          "value": "#222222",
+          "figmaName": "Shade 02"
+        },
+        {
+          "id": "figma-neutral-02",
+          "name": "neutral-02",
+          "type": "COLOR",
+          "value": "#EBEBEB",
+          "figmaName": "Neutral 02"
+        },
+        {
+          "id": "figma-primary",
+          "name": "primary",
+          "type": "COLOR",
+          "value": "#D33753",
+          "figmaName": "Primary"
+        },
+        {
+          "id": "figma-primary-pressed",
+          "name": "primary-pressed",
+          "type": "COLOR",
+          "value": "#EB4C60",
+          "figmaName": "Primary-pressed"
+        },
+        {
+          "id": "figma-primary-hover",
+          "name": "primary-hover",
+          "type": "COLOR",
+          "value": "#D23755",
+          "figmaName": "Primary-hover"
+        },
+        {
+          "id": "figma-primary-focus",
+          "name": "primary-focus",
+          "type": "COLOR",
+          "value": "#D33753",
+          "figmaName": "Primary-focus"
+        },
+        {
+          "id": "figma-secondary-hover",
+          "name": "secondary-hover",
+          "type": "COLOR",
+          "value": "#D3D3D3",
+          "figmaName": "Secondary-hover"
+        },
+        {
+          "id": "figma-secondary",
+          "name": "secondary",
+          "type": "COLOR",
+          "value": "#DDDDDD",
+          "figmaName": "Secondary"
+        },
+        {
+          "id": "figma-secondary-pressed",
+          "name": "secondary-pressed",
+          "type": "COLOR",
+          "value": "#C2C2C2",
+          "figmaName": "Secondary-pressed"
+        },
+        {
+          "id": "figma-black",
+          "name": "black",
+          "type": "COLOR",
+          "value": "#000000",
+          "figmaName": "black"
+        },
+        {
+          "id": "figma-secondary-focus",
+          "name": "secondary-focus",
+          "type": "COLOR",
+          "value": "#EBEBEB",
+          "figmaName": "Secondary-focus"
+        },
+        {
+          "id": "figma-white",
+          "name": "white",
+          "type": "COLOR",
+          "value": "#FFFFFF",
+          "figmaName": "white"
+        },
+        {
+          "id": "figma-gray",
+          "name": "gray",
+          "type": "COLOR",
+          "value": "#EBEBEB",
+          "figmaName": "gray"
+        },
+        {
+          "id": "figma-success",
+          "name": "success",
+          "type": "COLOR",
+          "value": "#008A05",
+          "figmaName": "success"
+        },
+        {
+          "id": "figma-text-secondary",
+          "name": "text-secondary",
+          "type": "COLOR",
+          "value": "#717171",
+          "figmaName": "text-secondary"
+        },
+        {
+          "id": "figma-warning",
+          "name": "warning",
+          "type": "COLOR",
+          "value": "#E07912",
+          "figmaName": "warning"
+        },
+        {
+          "id": "figma-text-disable",
+          "name": "text-disable",
+          "type": "COLOR",
+          "value": "#B0B0B0",
+          "figmaName": "text-disable"
+        },
+        {
+          "id": "figma-semantic/secondary-hover",
+          "name": "semantic/secondary-hover",
+          "type": "COLOR",
+          "value": "#D3D3D3",
+          "figmaName": "semantic/Secondary-hover"
+        },
+        {
+          "id": "figma-semantic/semantic/secondary-pressed",
+          "name": "semantic/semantic/secondary-pressed",
+          "type": "COLOR",
+          "value": "#C2C2C2",
+          "figmaName": "semantic/semantic/Secondary-pressed"
+        },
+        {
+          "id": "figma-semantic/semantic/semantic/secondary-pressed",
+          "name": "semantic/semantic/semantic/secondary-pressed",
+          "type": "COLOR",
+          "value": "#C2C2C2",
+          "figmaName": "semantic/semantic/semantic/Secondary-pressed"
+        },
+        {
+          "id": "figma-semantic/service-selected-tint",
+          "name": "semantic/service-selected-tint",
+          "type": "COLOR",
+          "value": "#F1A4A4",
+          "figmaName": "semantic/service-selected-tint"
+        },
+        {
+          "id": "figma-semantic/service-selected-border",
+          "name": "semantic/service-selected-border",
+          "type": "COLOR",
+          "value": "#C72D65",
+          "figmaName": "semantic/service-selected-border"
+        },
+        {
+          "id": "figma-semantic/service-hover",
+          "name": "semantic/service-hover",
+          "type": "COLOR",
+          "value": "#FCEDED",
+          "figmaName": "semantic/service-hover"
+        }
+      ]
+    },
+    {
+      "name": "Figma Layout",
+      "modes": [
+        {
+          "id": "f2",
+          "name": "Mode 1"
+        }
+      ],
+      "variables": [
+        {
+          "id": "figma-gradient-icon-button-1",
+          "name": "icon-button-1",
+          "type": "STRING",
+          "category": "GRADIENT",
+          "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(4.1582 -4.3501e-7 4.3501e-7 56.542 -1.5819 40)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+          "figmaName": "Gradient fill of Icon button"
+        },
+        {
+          "id": "figma-gradient-icon-button-2",
+          "name": "icon-button-2",
+          "type": "STRING",
+          "category": "GRADIENT",
+          "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\"), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\")",
+          "figmaName": "Gradient fill of Icon button"
+        },
+        {
+          "id": "figma-gradient-icon-button-3",
+          "name": "icon-button-3",
+          "type": "STRING",
+          "category": "GRADIENT",
+          "value": "linear-gradient(90deg, rgb(235, 76, 96) 0%, rgb(235, 76, 96) 100%), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\"), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\")",
+          "figmaName": "Gradient fill of Icon button"
+        },
+        {
+          "id": "figma-gradient-icon-button-4",
+          "name": "icon-button-4",
+          "type": "STRING",
+          "category": "GRADIENT",
+          "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 36 36' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(3.7424 -3.915e-7 3.915e-7 50.887 -1.4237 36)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+          "figmaName": "Gradient fill of Icon button"
+        }
+      ]
+    }
+  ],
+  "conflicts": [],
+  "typography": {
+    "status": "review-required",
+    "applied": false,
+    "families": [
+      "SF Pro"
+    ],
+    "styles": [
+      {
+        "name": "Body Copy/16pt Semibold",
+        "raw": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Semibold",
+          "size": "16",
+          "weight": "590",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      },
+      {
+        "name": "Body Copy/16pt Regular",
+        "raw": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+        "fields": {
+          "family": "SF Pro",
+          "style": "Regular",
+          "size": "16",
+          "weight": "400",
+          "lineHeight": "100",
+          "letterSpacing": "0"
+        },
+        "lineHeight": {
+          "status": "review-required",
+          "value": null,
+          "raw": "100",
+          "reason": "퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        },
+        "questions": [
+          "줄높이 확인: 퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다."
+        ]
+      }
+    ],
+    "questions": [
+      "대표 글꼴과 기존 --font-sans·--text-*·--leading-*에 연결할 스타일을 학생이 선택하세요. 원본 값과 역할을 별도 글자 계획에서 승인받기 전에는 적용하지 않습니다."
+    ]
+  },
+  "effects": {
+    "converted": [],
+    "review": []
+  },
+  "gradients": [
+    {
+      "name": "icon-button-1",
+      "part": "icon-button",
+      "partName": "Icon button",
+      "node": "393:9507",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(4.1582 -4.3501e-7 4.3501e-7 56.542 -1.5819 40)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "uses": [
+        "Icon button=Default, Size=L, Type=Primary  (414:1896) · Text",
+        "Icon button=Default, Size=S, Type=Secondary (402:69) · Text",
+        "Icon button=Hover, Size=S, Type=Secondary (402:73) · Text",
+        "Icon button=Pressed, Size=S, Type=Secondary (402:77) · Text",
+        "Icon button=Focus, Size=S, Type=Secondary (402:81) · Text",
+        "Icon button=Disabled, Size=S, Type=Secondary (402:87) · Text"
+      ]
+    },
+    {
+      "name": "icon-button-2",
+      "part": "icon-button",
+      "partName": "Icon button",
+      "node": "393:9507",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\"), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "uses": [
+        "Icon button=Hover, Size=L, Type=Primary  (414:1903) · root",
+        "Icon button=Hover, Size=L, Type=Primary  (414:1903) · Text"
+      ]
+    },
+    {
+      "name": "icon-button-3",
+      "part": "icon-button",
+      "partName": "Icon button",
+      "node": "393:9507",
+      "value": "linear-gradient(90deg, rgb(235, 76, 96) 0%, rgb(235, 76, 96) 100%), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\"), url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-3.9578 4 -4 -486.33 39.77 0.0000061807)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "uses": [
+        "Icon button=Pressed, Size=L, Type=Primary  (414:1910) · root",
+        "Icon button=Pressed, Size=L, Type=Primary  (414:1910) · Text"
+      ]
+    },
+    {
+      "name": "icon-button-4",
+      "part": "icon-button",
+      "partName": "Icon button",
+      "node": "393:9507",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 36 36' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(3.7424 -3.915e-7 3.915e-7 50.887 -1.4237 36)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "uses": [
+        "Icon button=Focus, Size=L, Type=Primary  (414:1924) · Text"
+      ]
+    }
+  ],
+  "raw": {
+    "Gradient 02": "",
+    "Shade 01": "#FFFFFF",
+    "Gradient 03": ",",
+    "Gradient 01": ",,",
+    "Shade 02": "#222222",
+    "Neutral 02": "#EBEBEB",
+    "Primary": "#d33753",
+    "Primary-pressed": "#eb4c60",
+    "Primary-hover": "#d23755",
+    "Primary-focus": "#d33753",
+    "Secondary-hover": "#d3d3d3",
+    "Secondary": "#dddddd",
+    "Secondary-pressed": "#c2c2c2",
+    "black": "#000000",
+    "Secondary-focus": "#ebebeb",
+    "white": "#ffffff",
+    "gray": "#ebebeb",
+    "success": "#008a05",
+    "text-secondary": "#717171",
+    "warning": "#e07912",
+    "text-disable": "#b0b0b0",
+    "semantic/Secondary-hover": "#d3d3d3",
+    "semantic/semantic/Secondary-pressed": "#c2c2c2",
+    "semantic/semantic/semantic/Secondary-pressed": "#c2c2c2",
+    "semantic/service-selected-tint": "#f1a4a4",
+    "semantic/service-selected-border": "#c72d65",
+    "Body Copy/16pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 16, weight: 590, lineHeight: 100, letterSpacing: 0)",
+    "Body Copy/16pt Regular": "Font(family: \"SF Pro\", style: Regular, size: 16, weight: 400, lineHeight: 100, letterSpacing: 0)",
+    "semantic/service-hover": "#fceded"
+  }
+}
