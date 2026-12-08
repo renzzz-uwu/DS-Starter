@@ -1,0 +1,25 @@
+.page-Home {
+  display: grid;
+  gap: calc(var(--spacing) * 10);
+}
+.page-Home__hero-title {
+  display: grid;
+}
+.page-Home__nav-hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--spacing) * 3);
+  align-items: center;
+}
+.page-Home__explore-stays {
+  display: grid;
+  gap: calc(var(--spacing) * 4);
+}
+.page-Home__inspiration {
+  display: grid;
+  gap: calc(var(--spacing) * 3);
+}
+.page-Home__footer {
+  display: grid;
+  gap: calc(var(--spacing) * 3);
+}

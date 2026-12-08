@@ -1,0 +1,12 @@
+.page-BookingConfirmation {
+  display: grid;
+  gap: calc(var(--spacing) * 8);
+}
+.page-BookingConfirmation__summary {
+  display: grid;
+  gap: calc(var(--spacing) * 3);
+}
+.page-BookingConfirmation__details-host {
+  display: grid;
+  gap: calc(var(--spacing) * 3);
+}

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "IconButton": {
+      "reviewVersion": 2,
+      "reviewer": "pnpm ds:review ServiceTab",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/mQSZH8vai3MnhGd7zlv1QW/Hojancy-3pageAirbnb?node-id=393-9507&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "ghost",
+            "size": "lg",
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Arrow, Focus, StudentGlyphs; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-08T18:53:16.773Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Arrow",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "sm",
+            "type": "button"
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "lg",
+            "type": "button"
+          }
+        },
+        {
+          "story": "StudentGlyphs",
+          "file": "src\\components\\IconButton\\IconButton.stories.tsx",
+          "props": {
+            "variant": "ghost",
+            "size": "lg",
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "f2e7014de6d4f579beda43752a7fd8d08f4520588ae47fab70e6bb8d79be271f",
+        "cssHash": "f8b9c42fd93f91a1f325711ec57cba0a515a3baca9007a2b0b72918be016ab21",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "03c489663cf16a1a9735fba1e579099c7ddaf754de2180316e4ad1e327b6f32e"
+      }
+    },
+    "ServiceTab": {
+      "reviewVersion": 2,
+      "reviewer": "HoJancy",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/mQSZH8vai3MnhGd7zlv1QW/Hojancy-3pageAirbnb?node-id=418-3150&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "picture": "all",
+            "selected": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "picture": "homes",
+            "selected": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: All, Selected; appearance:true, pointer:true, keyboard:true; ",
+      "reviewedAt": "2026-12-08T19:08:55.224Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "All",
+          "file": "src\\components\\ServiceTab\\ServiceTab.stories.tsx",
+          "props": {
+            "picture": "all",
+            "selected": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Selected",
+          "file": "src\\components\\ServiceTab\\ServiceTab.stories.tsx",
+          "props": {
+            "picture": "homes",
+            "selected": true,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "2dee20c2335c5695833ee1ad31671154f3b20341b766c6cd314f46085a46233d",
+        "cssHash": "34c8e779f9ae75a2556d1523851877e2803526864650b5d3446f431b8dc302c6",
+        "dependencyHash": "2611252ccf63d660f41907dd2d034c933d46beccc607b4e827d6e02fe043e9e5"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "03c489663cf16a1a9735fba1e579099c7ddaf754de2180316e4ad1e327b6f32e"
+      }
+    }
+  },
+  "history": [
+    {
+      "component": "ServiceTab",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "HoJancy",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/mQSZH8vai3MnhGd7zlv1QW/Hojancy-3pageAirbnb?node-id=418-3150&m=dev"
+        },
+        "scope": [
+          {
+            "props": {
+              "picture": "all",
+              "selected": false,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "picture": "homes",
+              "selected": true,
+              "type": "button"
+            },
+            "states": [
+              "default",
+              "hover",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: All, Selected; appearance:true, pointer:true, keyboard:true; ",
+        "reviewedAt": "2026-12-08T18:54:56.467Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "pointer",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "All",
+            "file": "src\\components\\ServiceTab\\ServiceTab.stories.tsx",
+            "props": {
+              "picture": "all",
+              "selected": false,
+              "type": "button"
+            }
+          },
+          {
+            "story": "Selected",
+            "file": "src\\components\\ServiceTab\\ServiceTab.stories.tsx",
+            "props": {
+              "picture": "homes",
+              "selected": true,
+              "type": "button"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "2dee20c2335c5695833ee1ad31671154f3b20341b766c6cd314f46085a46233d",
+          "cssHash": "34c8e779f9ae75a2556d1523851877e2803526864650b5d3446f431b8dc302c6",
+          "dependencyHash": "2611252ccf63d660f41907dd2d034c933d46beccc607b4e827d6e02fe043e9e5"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "03c489663cf16a1a9735fba1e579099c7ddaf754de2180316e4ad1e327b6f32e"
+        }
+      }
+    }
+  ]
+}

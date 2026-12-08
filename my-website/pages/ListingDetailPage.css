@@ -1,0 +1,18 @@
+.page-ListingDetail {
+  display: grid;
+  gap: calc(var(--spacing) * 8);
+}
+.page-ListingDetail__detail-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--spacing) * 3);
+  align-items: center;
+}
+.page-ListingDetail__guest-favourite {
+  display: grid;
+  gap: calc(var(--spacing) * 2);
+}
+.page-ListingDetail__booking-card {
+  display: grid;
+  gap: calc(var(--spacing) * 2);
+}

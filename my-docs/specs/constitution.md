@@ -12,21 +12,27 @@
 
 ## Principles
 
-1. [NEEDS CLARIFICATION: Which 3–5 rules must this website follow? Your inbox brief is still the empty starter form, so no rule is written down yet.]
+1. Every word on the site comes from my documents or my answers — nothing invented (student, 2026-12-09).
+2. Only approved kit parts are used; no new UI libraries and no copies of them (student, 2026-12-09).
+3. All data is demo data — no accounts, no payments, no host tools (student, 2026-12-09).
 
 ## Voice and tone
 
-- [NEEDS CLARIFICATION: How should the website talk — for example short and friendly, or formal and detailed?]
+- Short and friendly: plain words, short sentences, warm (student, 2026-12-08).
 
 ## Look and feel
 
-- Figma file: Hojancy-3pageAirbnb — https://www.figma.com/design/mQSZH8vai3MnhGd7zlv1QW/Hojancy-3pageAirbnb?node-id=389-2751&m=dev
-- Mood words: [NEEDS CLARIFICATION: Which three mood words describe the look?]
-- Notes from the documents: The link above points at the whole Figma canvas, named "Homework", not at one screen (from: the kit's Figma check). The three screens you asked for are drawn at 1440px wide (from: your message). Colors and fonts come from the Figma file; the kit still holds its sample colors, so they have to be brought in with `pnpm ds:figma` before any part or page is built.
+- Figma file: Hojancy-3pageAirbnb (`mQSZH8vai3MnhGd7zlv1QW`). Three 1440px screens saved 2026-12-09 from nodes 389-2752 (Home), 812-393 (Listing Detail) and 812-1056 (Booking Confirmation) into `my-website/figma/`.
+- Mood words: none recorded — the student chose "Leave it out for now" (2026-12-09). The look comes from the three screens and the approved palette (`docs/plans/tokens.md` revision 1).
+- Colors: the main action is the approved primary red `#D33753`; body text is `#222222` and supporting lines are `#717171` (student, 2026-12-09).
+- Notes from the documents: the kit's sample colors are gone; the student's palette is imported and all 16 base roles plus the three ServiceTab roles are applied.
 
 ## Out of scope
 
-- [NEEDS CLARIFICATION: What must this website NOT do?]
+- No real payments, no sign-in or accounts, no host-side tools — demo data only (student, 2026-12-08).
+- No error, empty or "nothing to show" states in this build: the three pages always render their fixed demo content (student, 2026-12-09).
+- No pictures that do not already exist in `my-assets/images`: no stay photos, gallery photos, destination images or host avatars are invented, generated, downloaded or substituted.
+- Only the three desktop pages at 1440px; no extra pages and no breakpoint the source does not define.
 
 ## Kit rules
 
