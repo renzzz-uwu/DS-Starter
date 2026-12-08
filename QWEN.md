@@ -1,6 +1,8 @@
 # Qwen Code
 
-Always reply in English, even if the student writes in another language, unless the student explicitly asks for another language. Never ask for, read, print or save the student's API key; the student connects it with `/auth`. No scripted or looped Qwen runs.
+Always reply in English, even if the student writes in another language, unless the student explicitly asks for another language. Never ask for, read, print or save the student'
+
+s API key; the student connects it with `/auth`. No scripted or looped Qwen runs.
 
 Kit checks on: the kit adds "[Kit checks on]" to every student message (user-prompt-submit-context). Before any part, page, color or deploy work, look for it in the current message only (never judge by file times); if it is missing, the kit's checks are off: say "The kit's checks are off. Run the install command again (it turns them on), reload VS Code, then start a new chat." and stop. Never run `scripts/qwen-hooks-approve.mjs` or touch `hookApprovals.json` (only the student's install approves the kit's hooks).
 
